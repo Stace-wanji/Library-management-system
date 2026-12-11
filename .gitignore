@@ -1,0 +1,39 @@
+node_modules/
+api/node_modules/
+client/node_modules/
+.env
+.env.local
+api/.env
+client/.env
+dist/
+api/dist/
+client/dist/
+coverage/
+api/coverage/
+api/src/generated/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+^Z
+type .gitignore
+(
+echo node_modules/
+echo api/node_modules/
+echo client/node_modules/
+echo .env
+echo .env.local
+echo api/.env
+echo client/.env
+echo dist/
+echo api/dist/
+echo client/dist/
+echo coverage/
+echo api/coverage/
+echo api/src/generated/
+echo *.log
+echo npm-debug.log*
+echo .DS_Store
+echo Thumbs.db
+) > .gitignore
+type .gitignore
